@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+; ContextCMD - Remove from Context Menu
+; Developer: ExEintel
+
+[-HKEY_CLASSES_ROOT\Directory\Background\shell\ContextCMD]
+[-HKEY_CLASSES_ROOT\Directory\Background\shell\ContextCMDAdmin]
+[-HKEY_CLASSES_ROOT\Directory\shell\ContextCMD]
+[-HKEY_CLASSES_ROOT\Directory\shell\ContextCMDAdmin]
+[-HKEY_CLASSES_ROOT\Drive\shell\ContextCMD]
+[-HKEY_CLASSES_ROOT\Drive\shell\ContextCMDAdmin]

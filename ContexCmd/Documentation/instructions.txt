@@ -1,0 +1,50 @@
+================================================================================
+                        ContextCMD - User Instructions
+                              Developer: ExEintel
+================================================================================
+
+DESCRIPTION
+-----------
+ContextCMD is a lightweight Windows tweak that adds Command Prompt options 
+to your right-click context menu for quick access.
+
+FEATURES
+--------
+• Open CMD Here - Opens Command Prompt in the current directory
+• Open CMD Here as Administrator - Opens elevated Command Prompt in current directory
+
+INSTALLATION
+------------
+1. Extract all files to a permanent location (e.g., C:\Tools\ContextCMD)
+2. Double-click "install.reg"
+3. Click "Yes" when Windows asks for confirmation
+4. Click "Yes" to add to registry
+5. Installation complete!
+
+UNINSTALLATION
+--------------
+1. Double-click "uninstall.reg"
+2. Click "Yes" when Windows asks for confirmation
+3. Context menu entries will be removed immediately
+
+USAGE
+-----
+1. Right-click in any folder or on the desktop
+2. Select "Open CMD Here" for normal privileges
+3. Select "Open CMD Here as Administrator" for admin privileges
+   (UAC prompt will appear)
+
+COMPATIBILITY
+-------------
+• Windows 10 (all versions)
+• Windows 11 (all versions)
+• Windows 8/8.1
+• Windows 7
+
+NOTES
+-----
+• Administrator option requires User Account Control (UAC) enabled
+• Works in empty folder space (background) and on folder icons
+• Works on drives in File Explorer
+
+================================================================================

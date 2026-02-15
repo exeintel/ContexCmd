@@ -1,0 +1,54 @@
+Windows Registry Editor Version 5.00
+
+; ContextCMD - Add Command Prompt to Context Menu
+; Developer: ExEintel
+
+; Add "Open CMD Here" for directories (background)
+[HKEY_CLASSES_ROOT\Directory\Background\shell\ContextCMD]
+@="Open CMD Here"
+"Icon"="%SystemRoot%\\System32\\cmd.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\ContextCMD\command]
+@="cmd.exe /s /k pushd \"%V\""
+
+; Add "Open CMD Here as Administrator" for directories (background)
+[HKEY_CLASSES_ROOT\Directory\Background\shell\ContextCMDAdmin]
+@="Open CMD Here as Administrator"
+"Icon"="%SystemRoot%\\System32\\cmd.exe,0"
+"HasLUAShield"=""
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\ContextCMDAdmin\command]
+@="powershell.exe -Command \"Start-Process cmd.exe -ArgumentList '/s /k pushd \\\"%V\\\"' -Verb RunAs\""
+
+; Add "Open CMD Here" for folders
+[HKEY_CLASSES_ROOT\Directory\shell\ContextCMD]
+@="Open CMD Here"
+"Icon"="%SystemRoot%\\System32\\cmd.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ContextCMD\command]
+@="cmd.exe /s /k pushd \"%V\""
+
+; Add "Open CMD Here as Administrator" for folders
+[HKEY_CLASSES_ROOT\Directory\shell\ContextCMDAdmin]
+@="Open CMD Here as Administrator"
+"Icon"="%SystemRoot%\\System32\\cmd.exe,0"
+"HasLUAShield"=""
+
+[HKEY_CLASSES_ROOT\Directory\shell\ContextCMDAdmin\command]
+@="powershell.exe -Command \"Start-Process cmd.exe -ArgumentList '/s /k pushd \\\"%V\\\"' -Verb RunAs\""
+
+; Add to Drives
+[HKEY_CLASSES_ROOT\Drive\shell\ContextCMD]
+@="Open CMD Here"
+"Icon"="%SystemRoot%\\System32\\cmd.exe,0"
+
+[HKEY_CLASSES_ROOT\Drive\shell\ContextCMD\command]
+@="cmd.exe /s /k pushd \"%V\""
+
+[HKEY_CLASSES_ROOT\Drive\shell\ContextCMDAdmin]
+@="Open CMD Here as Administrator"
+"Icon"="%SystemRoot%\\System32\\cmd.exe,0"
+"HasLUAShield"=""
+
+[HKEY_CLASSES_ROOT\Drive\shell\ContextCMDAdmin\command]
+@="powershell.exe -Command \"Start-Process cmd.exe -ArgumentList '/s /k pushd \\\"%V\\\"' -Verb RunAs\""
